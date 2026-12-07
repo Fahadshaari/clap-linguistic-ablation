@@ -1,0 +1,4 @@
+category,n,original_r5_pct,category_r5_pct,random_r5_pct,difference_pp,ci95_low_pp,ci95_high_pp,holm_adjusted_p,mrr_difference
+noun_phrase,604,39.57,28.97,34.37,-5.40,-8.70,-2.31,0.0047,-0.0504
+sound_event_verb,604,39.57,37.25,36.03,1.23,-1.59,4.03,0.4172,0.0133
+spatial_expression,601,39.43,38.27,27.82,10.45,7.45,13.55,0.0010,0.0764

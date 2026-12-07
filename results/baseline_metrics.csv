@@ -1,0 +1,4 @@
+candidate_audios,text_queries,recall_at_1,recall_at_5,recall_at_10,mrr,median_rank
+50,250,0.652,0.896,0.956,0.7613,1
+100,500,0.524,0.850,0.934,0.6695,1
+1045,5225,0.1598,0.3983,0.5309,0.2782,9

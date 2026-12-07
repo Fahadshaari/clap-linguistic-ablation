@@ -1,0 +1,2 @@
+# Historical results
+These CSVs are transcribed from historical notebook outputs and milestone reports. They were not regenerated in this handoff. Baseline candidate-pool sizes are not directly comparable. Category effects compare target deletion with random deletion; positive spatial effect is not improvement over intact captions. The H1 notebook writes newly computed results into clotho_data/results/. Keep these historical values separate from future runs.

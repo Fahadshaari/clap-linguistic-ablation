@@ -1,0 +1,9 @@
+numpy
+pandas
+torch
+laion-clap
+spacy
+py7zr
+requests
+ipykernel
+jupyterlab

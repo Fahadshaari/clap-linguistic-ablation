@@ -1,0 +1,5 @@
+category,eligible_captions,total_captions,coverage_pct
+noun_phrase,5211,5225,99.73
+sound_event_verb,2321,5225,44.42
+spatial_expression,868,5225,16.61
+all_three,604,5225,11.56

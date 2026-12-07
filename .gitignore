@@ -1,0 +1,16 @@
+.DS_Store
+.env
+.env.*
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+clotho_data/
+data/
+cache/
+checkpoints/
+*.pt
+*.pth
+*.wav
+*.7z
+*.npz
+*.npy

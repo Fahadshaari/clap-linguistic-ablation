@@ -1,0 +1,28 @@
+{
+  "status": "proposed_not_verified",
+  "checkpoint": "630k-audioset-fusion-best.pt",
+  "dimensions": [
+    512,
+    256,
+    512
+  ],
+  "activation": "ReLU",
+  "zero_initialize_output_layer": true,
+  "batch_distinct_audio_ids": 64,
+  "optimizer": "AdamW",
+  "initial_lr": 0.0001,
+  "lr_grid": [
+    0.00001,
+    0.0001,
+    0.0003
+  ],
+  "weight_decay": 0.01,
+  "temperature": 0.07,
+  "max_epochs": 30,
+  "early_stopping_patience": 5,
+  "selection_metric": "validation_R@5",
+  "final_seed_count": 3,
+  "random_controls": 5,
+  "bootstrap_resamples_reported": 2000,
+  "bootstrap_resamples_notebook": 3000
+}
